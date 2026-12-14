@@ -1,0 +1,18 @@
+# Builds do STM32CubeIDE
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.o
+*.d
+
+# Configurações locais da IDE / macOS
+.metadata/
+.settings/
+.DS_Store
+*.launch
