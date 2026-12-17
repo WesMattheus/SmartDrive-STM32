@@ -25,9 +25,10 @@ O firmware segue uma arquitetura modular em camadas sobre a **STM32 HAL**, separ
 
 | Periférico | Interface / Endereço | Pinos na NUCLEO-L476RG | Função |
 | :--- | :--- | :--- | :--- |
-| **PCF8591** (ADC) | `I2C1` (`0x48`) | `PB8` (SCL), `PB9` (SDA) | Leitura do acelerador simulado (`CH3`) |
-| **L3G4200D** (Giroscópio) | `I2C1` (`0x69`) | `PB8` (SCL), `PB9` (SDA) | Detecção de curvas/manobras bruscas (`X, Y, Z`) |
-| **OLED SSD1315** | `I2C1` (`0x3C`) | `PB8` (SCL), `PB9` (SDA) | Exibição de 3 telas de telemetria local |
+| **PCF8591** (ADC) | `I2C1` (`0x48`) | `PB6` (SCL), `PB7` (SDA) | Leitura do acelerador simulado (`CH3`) |
+| **L3G4200D** (Giroscópio) | `I2C1` (`0x69`) | `PB6` (SCL), `PB7
+` (SDA) | Detecção de curvas/manobras bruscas (`X, Y, Z`) |
+| **OLED SSD1315** | `I2C1` (`0x3C`) | `PB6` (SCL), `PB7` (SDA) | Exibição de 3 telas de telemetria local |
 | **GPS NEO-6M** | `USART1` (9600 bps, IT) | `PA9` (TX), `PA10` (RX) | Recepção NMEA (`$GPRMC`) em segundo plano |
 | **Matriz 1088AS (MAX7219)** | GPIO (*Bit-banging*) | `PB5`/`D4` (DIN), `PB4`/`D5` (CS), `PB10`/`D6` (CLK) | Painel de ícones de alerta (`✓`, `!`, `↱`, `X`) |
 | **Telemetria PC (ST-Link)** | `USART2` (115200 bps) | `PA2` (TX), `PA3` (RX) | Envio contínuo de logs em formato CSV |
